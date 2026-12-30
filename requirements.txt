@@ -1,0 +1,11 @@
+openai
+faiss-cpu
+numpy
+pandas
+matplotlib
+pypdf
+pydantic
+requests
+python-dotenv
+gradio
+jupyter
