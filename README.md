@@ -9,5 +9,5 @@ Final: Abrir el notebook y ejecutar todas las celdas. Encontraras en la última 
 ## Archivos del sistema
 - `asistente_tenerife.ipynb`: el notebook para todo el proyecto.
 - `INFORME.md`: lo que es el informe final.
-- `data/TENERIFE.pdf`: la guía turística que se nos ha dado.
+- `TENERIFE.pdf`: la guía turística que se nos ha dado.
 - `requirements.txt`: que dependencias son las que requiere el proyecto.
